@@ -1,0 +1,98 @@
+<svg width="1600" height="720" viewBox="0 0 1600 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#ECFCCB"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.74"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="720" rx="32" fill="url(#bg)"/>
+
+  <circle cx="1360" cy="108" r="140" fill="#38BDF8" fill-opacity="0.16"/>
+  <circle cx="150" cy="630" r="190" fill="#22C55E" fill-opacity="0.12"/>
+  <circle cx="1220" cy="620" r="200" fill="#2563EB" fill-opacity="0.08"/>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="70" width="1460" height="580" rx="28" fill="url(#card)"/>
+  </g>
+
+  <g opacity="0.75">
+    <path d="M935 470H1455" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M935 400H1455" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M935 330H1455" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M935 260H1455" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M935 540H1455" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M935 220V560" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M1020 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M1105 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M1190 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M1275 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M1360 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M1445 220V560" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+
+  <path d="M950 505C995 480 1015 448 1060 420C1102 394 1122 368 1165 340C1206 313 1228 307 1270 286C1310 266 1338 246 1376 215C1405 191 1425 165 1450 142" stroke="#2563EB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M950 525C993 521 1014 514 1056 506C1097 498 1118 488 1160 478C1203 468 1225 463 1268 454C1311 446 1335 443 1377 438C1408 434 1428 431 1450 428" stroke="#F97316" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#2563EB">
+    <circle cx="950" cy="505" r="8"/>
+    <circle cx="1060" cy="420" r="8"/>
+    <circle cx="1165" cy="340" r="8"/>
+    <circle cx="1270" cy="286" r="8"/>
+    <circle cx="1376" cy="215" r="8"/>
+    <circle cx="1450" cy="142" r="8"/>
+  </g>
+  <g fill="#F97316">
+    <circle cx="950" cy="525" r="8"/>
+    <circle cx="1056" cy="506" r="8"/>
+    <circle cx="1160" cy="478" r="8"/>
+    <circle cx="1268" cy="454" r="8"/>
+    <circle cx="1377" cy="438" r="8"/>
+    <circle cx="1450" cy="428" r="8"/>
+  </g>
+
+  <rect x="930" y="86" width="164" height="48" rx="24" fill="#DBEAFE"/>
+  <text x="1012" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1D4ED8">Standard ResNet-18</text>
+
+  <rect x="1112" y="86" width="196" height="48" rx="24" fill="#FFEDD5"/>
+  <text x="1210" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#C2410C">ResNet-18 + GlobalNorm</text>
+
+  <text x="120" y="178" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#0F766E">Controlled Vision Experiment</text>
+  <text x="120" y="264" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" fill="#0F172A">ResNet-18 vs.</text>
+  <text x="120" y="344" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" fill="#0F172A">GlobalNorm</text>
+
+  <text x="120" y="412" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500" fill="#334155">
+    Reproducible PyTorch training, Slurm execution, automated report generation,
+  </text>
+  <text x="120" y="452" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500" fill="#334155">
+    and controlled comparison on a 500-class ImageNet subset.
+  </text>
+
+  <g>
+    <rect x="120" y="515" width="222" height="84" rx="20" fill="#FFFFFF" fill-opacity="0.9" stroke="#BFDBFE"/>
+    <text x="145" y="548" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#475569">Standard Val Top-1</text>
+    <text x="145" y="588" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#1D4ED8">67.40%</text>
+  </g>
+
+  <g>
+    <rect x="362" y="515" width="240" height="84" rx="20" fill="#FFFFFF" fill-opacity="0.9" stroke="#FED7AA"/>
+    <text x="387" y="548" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#475569">GlobalNorm Val Top-1</text>
+    <text x="387" y="588" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#C2410C">11.81%</text>
+  </g>
+
+  <g>
+    <rect x="622" y="515" width="220" height="84" rx="20" fill="#FFFFFF" fill-opacity="0.9" stroke="#BBF7D0"/>
+    <text x="647" y="548" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#475569">Parameter Count</text>
+    <text x="647" y="588" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#15803D">11.43M</text>
+  </g>
+
+  <text x="930" y="610" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#475569">Same training budget, same hardware, very different convergence.</text>
+</svg>

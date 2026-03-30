@@ -1,0 +1,43 @@
+name: repo-sanity
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  sanity:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify Python syntax
+        run: |
+          python -m py_compile \
+            generate_report.py \
+            assemble_submission.py \
+            resnet18_standard.py \
+            resnet18_globalnorm.py \
+            vision_a2_trainlib.py
+
+      - name: Verify documentation assets
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f Makefile
+          test -f docs/assignment2_report.pdf
+          test -f docs/figures/accuracy_curves.png
+          test -f docs/figures/loss_curves.png
+          test -f docs/figures/project_banner.svg
+
+      - name: Verify Makefile targets
+        run: |
+          make -n report
+          make -n package
+          make -n docs

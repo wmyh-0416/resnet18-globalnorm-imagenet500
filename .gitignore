@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.npm-global/
+
+# Jupyter / editor state
+.ipynb_checkpoints/
+
+# Dataset and large local assets
+data/
+overlay*.ext3
+node-v*-linux-x64/
+node-v*-linux-x64.tar.xz
+CSCI_3033_076_Vision_Meets_ML_A2.pdf
+
+# Experiment outputs and temporary packaging
+artifacts/
+submission_package/
+vision_a2_submission.zip
+tuning_artifacts/
+smoke_artifacts/
+
+# Runtime helpers and logs
+.gpu_keepalive/
+*.aux
+*.out
+*.err
+
+# Local scratch / tests
+test_extract_targeted/
+testdir/
+
+# OS files
+.DS_Store
